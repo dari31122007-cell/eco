@@ -1,0 +1,286 @@
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes pulseThreeSteps {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(45, 106, 79, 0.6); /* Цвет под тему EcoRide */
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 12px rgba(45, 106, 79, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(45, 106, 79, 0);
+    }
+}
+
+.pulse-button {
+    animation: pulseThreeSteps 2s infinite;
+}
+
+.help-block {
+    color: #dc3545 !important;
+    font-weight: 500;
+}
+
+.invalid-feedback {
+    color: #dc3545 !important;
+    font-weight: 500;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.15) !important;
+}
+
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 50vh;
+        max-height: 600px;
+    }
+    
+    .hero-content {
+        padding-top: 120px;
+        padding-bottom: 40px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+    }
+    
+
+    .hero-content .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .stat-label {
+        font-size: 0.9rem;
+    }
+    
+
+    .feature-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .feature-number {
+        width: 50px;
+        height: 50px;
+        line-height: 50px;
+        font-size: 1.2rem;
+    }
+    
+
+    .route-card img {
+        height: 200px;
+    }
+    
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+    
+
+    .testimonial-card {
+        padding: 1.5rem;
+    }
+    
+
+    .py-5 .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .navbar-toggler {
+        border-color: rgba(255,255,255,0.5);
+    }
+}
+
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.6rem;
+    }
+    
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .admin-hero {
+        padding: 2rem 1.5rem;
+    }
+    
+    .admin-hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .admin-badge {
+        font-size: 0.7rem;
+    }
+    
+    .stat-card {
+        padding: 1.5rem;
+    }
+    
+    .stat-value {
+        font-size: 1.8rem;
+    }
+    
+    .manage-card {
+        padding: 1rem;
+    }
+    
+    .manage-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .manage-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .manage-info h5 {
+        font-size: 0.95rem;
+    }
+    
+    .manage-info p {
+        font-size: 0.8rem;
+    }
+    
+    .recent-table {
+        font-size: 0.85rem;
+    }
+    
+    .recent-table th,
+    .recent-table td {
+        padding: 0.5rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .profile-header {
+        padding: 2rem 1.5rem;
+    }
+    
+    .profile-avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    
+    .profile-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .profile-header p {
+        font-size: 0.9rem;
+    }
+    
+    .btn-edit-profile {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .stat-card {
+        padding: 1.5rem;
+    }
+    
+    .stat-value {
+        font-size: 2rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .edit-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .form-control-modern {
+        padding: 12px 14px;
+        font-size: 0.95rem;
+    }
+    
+    .btn-save {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .table-responsive {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .grid-view table {
+        min-width: 600px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+    
+    .btn-lg {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+}
